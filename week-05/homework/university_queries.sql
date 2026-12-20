@@ -9,7 +9,7 @@
 USE university_db;
 
 /*
- * Query 1: Basic SELECT — List All Students
+ * Query 1: Basic SELECT — List All Students.
  * Description: Retrieves all core profile and academic columns from the students table
  *              ordered by student_id to inspect the complete roster.
  * Expected Output: All 8 student records with ID, code, name, email, gender, DOB, year, GPA, and department.
